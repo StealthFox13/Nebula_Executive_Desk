@@ -1,0 +1,2090 @@
+{
+  "project": "project:noera_archivist_core",
+  "document": "document:noera_compendia_guides_v1",
+  "tag_index": "noera_archivist_core_log",
+  "revision": "2026-11-15",
+  "sources": [
+    {
+      "id": "science",
+      "title": "Sciences Compendium",
+      "kind": "chat"
+    },
+    {
+      "id": "philosopher",
+      "title": "Philosopher Compendium",
+      "kind": "chat"
+    },
+    {
+      "id": "homesteading",
+      "title": "Homesteading compendium blueprint",
+      "kind": "chat"
+    },
+    {
+      "id": "culinary",
+      "title": "Culinary Compendium Framework",
+      "kind": "chat"
+    },
+    {
+      "id": "ai",
+      "title": "B.B.’s Complete Artificial Intelligence Compendium",
+      "kind": "chat"
+    },
+    {
+      "id": "universal",
+      "title": "BB Universal Compendium Creator Framework v1 1",
+      "kind": "document"
+    },
+    {
+      "id": "ai_framework",
+      "title": "BB Complete Artificial Intelligence Compendium Framework v1 1",
+      "kind": "document"
+    }
+  ],
+  "guides": [
+    {
+      "id": "science_01",
+      "domain": "science",
+      "title": "SI Base Units & Derived Units",
+      "family": "Measurement & Math Foundations",
+      "paperTag": "MTH",
+      "question": "What can I explain about si base units & derived units, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 10,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_02",
+      "domain": "science",
+      "title": "Metric Prefixes & Scientific Notation",
+      "family": "Measurement & Math Foundations",
+      "paperTag": "MTH",
+      "question": "What can I explain about metric prefixes & scientific notation, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 10,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_03",
+      "domain": "science",
+      "title": "Accuracy vs. Precision",
+      "family": "Measurement & Math Foundations",
+      "paperTag": "STA",
+      "question": "What can I explain about accuracy vs. precision, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 10,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_04",
+      "domain": "science",
+      "title": "Scientific Instruments",
+      "family": "Measurement & Math Foundations",
+      "paperTag": "MTH",
+      "question": "What can I explain about scientific instruments, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_05",
+      "domain": "science",
+      "title": "Numbers & Irrational Numbers (π, √2)",
+      "family": "Measurement & Math Foundations",
+      "paperTag": "MTH",
+      "question": "What can I explain about numbers & irrational numbers (π, √2), and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_06",
+      "domain": "science",
+      "title": "Geometry Basics & Golden Ratio",
+      "family": "Measurement & Math Foundations",
+      "paperTag": "MTH",
+      "question": "What can I explain about geometry basics & golden ratio, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_07",
+      "domain": "science",
+      "title": "Graphs & Data Plots",
+      "family": "Measurement & Math Foundations",
+      "paperTag": "STA",
+      "question": "What can I explain about graphs & data plots, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_08",
+      "domain": "science",
+      "title": "Probability & Statistics",
+      "family": "Measurement & Math Foundations",
+      "paperTag": "STA",
+      "question": "What can I explain about probability & statistics, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_09",
+      "domain": "science",
+      "title": "Trigonometry in Science",
+      "family": "Measurement & Math Foundations",
+      "paperTag": "TRI",
+      "question": "What can I explain about trigonometry in science, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_10",
+      "domain": "science",
+      "title": "States of Matter",
+      "family": "Matter & Materials",
+      "paperTag": "PHY",
+      "question": "What can I explain about states of matter, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_11",
+      "domain": "science",
+      "title": "Atomic Structure",
+      "family": "Matter & Materials",
+      "paperTag": "PHY",
+      "question": "What can I explain about atomic structure, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_12",
+      "domain": "science",
+      "title": "Periodic Table Layout",
+      "family": "Matter & Materials",
+      "paperTag": "CHE",
+      "question": "What can I explain about periodic table layout, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_13",
+      "domain": "science",
+      "title": "Molecules & Bonding",
+      "family": "Matter & Materials",
+      "paperTag": "CHE",
+      "question": "What can I explain about molecules & bonding, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_14",
+      "domain": "science",
+      "title": "Crystals vs. Amorphous Solids",
+      "family": "Matter & Materials",
+      "paperTag": "MAT",
+      "question": "What can I explain about crystals vs. amorphous solids, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_15",
+      "domain": "science",
+      "title": "Common Materials (Metals, Polymers, Ceramics)",
+      "family": "Matter & Materials",
+      "paperTag": "MAT",
+      "question": "What can I explain about common materials (metals, polymers, ceramics), and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_16",
+      "domain": "science",
+      "title": "Newton’s Laws",
+      "family": "Forces & Motion",
+      "paperTag": "FOR",
+      "question": "What can I explain about newton’s laws, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_17",
+      "domain": "science",
+      "title": "Gravity: Mass vs. Weight",
+      "family": "Forces & Motion",
+      "paperTag": "GRV",
+      "question": "What can I explain about gravity: mass vs. weight, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_18",
+      "domain": "science",
+      "title": "Friction, Tension, Pressure",
+      "family": "Forces & Motion",
+      "paperTag": "FOR",
+      "question": "What can I explain about friction, tension, pressure, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_19",
+      "domain": "science",
+      "title": "Simple Machines (Levers, Pulleys, Gears)",
+      "family": "Forces & Motion",
+      "paperTag": "MEC",
+      "question": "What can I explain about simple machines (levers, pulleys, gears), and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_20",
+      "domain": "science",
+      "title": "Work, Energy, Power",
+      "family": "Forces & Motion",
+      "paperTag": "MEC",
+      "question": "What can I explain about work, energy, power, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_21",
+      "domain": "science",
+      "title": "Forms of Energy (Kinetic, Potential, Chemical, Nuclear)",
+      "family": "Energy & Heat",
+      "paperTag": "THM",
+      "question": "What can I explain about forms of energy (kinetic, potential, chemical, nuclear), and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_22",
+      "domain": "science",
+      "title": "Conservation of Energy",
+      "family": "Energy & Heat",
+      "paperTag": "THM",
+      "question": "What can I explain about conservation of energy, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_23",
+      "domain": "science",
+      "title": "Heat Transfer (Conduction, Convection, Radiation)",
+      "family": "Energy & Heat",
+      "paperTag": "THM",
+      "question": "What can I explain about heat transfer (conduction, convection, radiation), and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_24",
+      "domain": "science",
+      "title": "Temperature Scales (C, K, F)",
+      "family": "Energy & Heat",
+      "paperTag": "THM",
+      "question": "What can I explain about temperature scales (c, k, f), and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_25",
+      "domain": "science",
+      "title": "Static Electricity & Charge",
+      "family": "Electricity Fundamentals ⚡",
+      "paperTag": "ELE",
+      "question": "What can I explain about static electricity & charge, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "ai"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_26",
+      "domain": "science",
+      "title": "Electric Current & Circuits",
+      "family": "Electricity Fundamentals ⚡",
+      "paperTag": "CIR",
+      "question": "What can I explain about electric current & circuits, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "ai"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_27",
+      "domain": "science",
+      "title": "Voltage, Resistance, Ohm’s Law",
+      "family": "Electricity Fundamentals ⚡",
+      "paperTag": "ELE",
+      "question": "What can I explain about voltage, resistance, ohm’s law, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "ai"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_28",
+      "domain": "science",
+      "title": "Magnetism Basics",
+      "family": "Electricity Fundamentals ⚡",
+      "paperTag": "EMF",
+      "question": "What can I explain about magnetism basics, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "ai"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_29",
+      "domain": "science",
+      "title": "Electromagnetic Induction",
+      "family": "Electricity Fundamentals ⚡",
+      "paperTag": "EMF",
+      "question": "What can I explain about electromagnetic induction, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "ai"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_30",
+      "domain": "science",
+      "title": "Wave Anatomy (λ, f, amplitude)",
+      "family": "Waves, Light, & Space Basics",
+      "paperTag": "PHY",
+      "question": "What can I explain about wave anatomy (λ, f, amplitude), and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_31",
+      "domain": "science",
+      "title": "Sound Waves vs. Light Waves",
+      "family": "Waves, Light, & Space Basics",
+      "paperTag": "PHY",
+      "question": "What can I explain about sound waves vs. light waves, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_32",
+      "domain": "science",
+      "title": "Electromagnetic Spectrum Overview",
+      "family": "Waves, Light, & Space Basics",
+      "paperTag": "EMF",
+      "question": "What can I explain about electromagnetic spectrum overview, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "ai"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_33",
+      "domain": "science",
+      "title": "Reflection, Refraction, Diffraction",
+      "family": "Waves, Light, & Space Basics",
+      "paperTag": "OPT",
+      "question": "What can I explain about reflection, refraction, diffraction, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_34",
+      "domain": "science",
+      "title": "Lenses, Mirrors, Prisms",
+      "family": "Waves, Light, & Space Basics",
+      "paperTag": "OPT",
+      "question": "What can I explain about lenses, mirrors, prisms, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_35",
+      "domain": "science",
+      "title": "Earth’s Structure (Crust, Mantle, Core)",
+      "family": "Waves, Light, & Space Basics",
+      "paperTag": "EAR",
+      "question": "What can I explain about earth’s structure (crust, mantle, core), and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_36",
+      "domain": "science",
+      "title": "Rock Cycle",
+      "family": "Waves, Light, & Space Basics",
+      "paperTag": "GEO",
+      "question": "What can I explain about rock cycle, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_37",
+      "domain": "science",
+      "title": "Water Cycle",
+      "family": "Waves, Light, & Space Basics",
+      "paperTag": "HYD",
+      "question": "What can I explain about water cycle, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_38",
+      "domain": "science",
+      "title": "Atmosphere Layers",
+      "family": "Waves, Light, & Space Basics",
+      "paperTag": "ATM",
+      "question": "What can I explain about atmosphere layers, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_39",
+      "domain": "science",
+      "title": "Sun & Solar Energy",
+      "family": "Waves, Light, & Space Basics",
+      "paperTag": "AST",
+      "question": "What can I explain about sun & solar energy, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_40",
+      "domain": "science",
+      "title": "Moon & Planetary Motion",
+      "family": "Waves, Light, & Space Basics",
+      "paperTag": "PLA",
+      "question": "What can I explain about moon & planetary motion, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "science_41",
+      "domain": "science",
+      "title": "Orbits & Rotation",
+      "family": "Waves, Light, & Space Basics",
+      "paperTag": "AST",
+      "question": "What can I explain about orbits & rotation, and where does my explanation become uncertain?",
+      "steps": [
+        "Write what you already understand in your own words.",
+        "Find one diagram or worked example in your own reference book; record its actual edition and page.",
+        "Sketch the relationship, label units where relevant, and keep one unanswered question."
+      ],
+      "minutes": 25,
+      "layout": "Diagram in the center; a definition or equation beside it; one worked example below.",
+      "sources": [
+        "science",
+        "universal"
+      ],
+      "connections": [
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "culinary_01",
+      "domain": "culinary",
+      "title": "A dish at three budgets",
+      "family": "Recipes & budgets",
+      "paperTag": "COO/REC/SUB",
+      "question": "Which elements matter most to this dish, and which can change with the budget?",
+      "steps": [
+        "Pick one dish, ingredient or real kitchen experience.",
+        "Note the setup, ingredients, changes and observations separately from explanations to research.",
+        "Record the source or recipe page, what you would repeat, and one next variation."
+      ],
+      "minutes": 25,
+      "layout": "Recipe or ingredient sketch; observations in the margin; variations and actual costs below.",
+      "sources": [
+        "culinary",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "culinary_02",
+      "domain": "culinary",
+      "title": "An ingredient biography",
+      "family": "Ingredients & history",
+      "paperTag": "COO/ING/HIS",
+      "question": "What do I want to know about an ingredient I already use?",
+      "steps": [
+        "Pick one dish, ingredient or real kitchen experience.",
+        "Note the setup, ingredients, changes and observations separately from explanations to research.",
+        "Record the source or recipe page, what you would repeat, and one next variation."
+      ],
+      "minutes": 25,
+      "layout": "Recipe or ingredient sketch; observations in the margin; variations and actual costs below.",
+      "sources": [
+        "culinary",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "culinary_03",
+      "domain": "culinary",
+      "title": "A flavor adjustment journal",
+      "family": "Flavor & technique",
+      "paperTag": "COO/FLV",
+      "question": "What changed when I adjusted just one flavor element?",
+      "steps": [
+        "Pick one dish, ingredient or real kitchen experience.",
+        "Note the setup, ingredients, changes and observations separately from explanations to research.",
+        "Record the source or recipe page, what you would repeat, and one next variation."
+      ],
+      "minutes": 25,
+      "layout": "Recipe or ingredient sketch; observations in the margin; variations and actual costs below.",
+      "sources": [
+        "culinary",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "culinary_04",
+      "domain": "culinary",
+      "title": "A new-food family journal",
+      "family": "Family meals",
+      "paperTag": "COO/CHD",
+      "question": "What did each person actually notice or enjoy, without assuming a preferred result?",
+      "steps": [
+        "Pick one dish, ingredient or real kitchen experience.",
+        "Note the setup, ingredients, changes and observations separately from explanations to research.",
+        "Record the source or recipe page, what you would repeat, and one next variation."
+      ],
+      "minutes": 25,
+      "layout": "Recipe or ingredient sketch; observations in the margin; variations and actual costs below.",
+      "sources": [
+        "culinary",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "culinary_05",
+      "domain": "culinary",
+      "title": "A regional flavor map",
+      "family": "Regions & culture",
+      "paperTag": "COO/HIS",
+      "question": "Which ingredients, techniques and histories would help me understand this regional dish?",
+      "steps": [
+        "Pick one dish, ingredient or real kitchen experience.",
+        "Note the setup, ingredients, changes and observations separately from explanations to research.",
+        "Record the source or recipe page, what you would repeat, and one next variation."
+      ],
+      "minutes": 25,
+      "layout": "Recipe or ingredient sketch; observations in the margin; variations and actual costs below.",
+      "sources": [
+        "culinary",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "culinary_06",
+      "domain": "culinary",
+      "title": "A kitchen reset that works",
+      "family": "Kitchen practice",
+      "paperTag": "COO/EFF/CLN",
+      "question": "Where does my cooking and cleanup routine lose time?",
+      "steps": [
+        "Pick one dish, ingredient or real kitchen experience.",
+        "Note the setup, ingredients, changes and observations separately from explanations to research.",
+        "Record the source or recipe page, what you would repeat, and one next variation."
+      ],
+      "minutes": 10,
+      "layout": "Recipe or ingredient sketch; observations in the margin; variations and actual costs below.",
+      "sources": [
+        "culinary",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "culinary_07",
+      "domain": "culinary",
+      "title": "Technique comparison",
+      "family": "Flavor & technique",
+      "paperTag": "COO/TEC",
+      "question": "What differences do I observe when the same ingredient is prepared two ways?",
+      "steps": [
+        "Pick one dish, ingredient or real kitchen experience.",
+        "Note the setup, ingredients, changes and observations separately from explanations to research.",
+        "Record the source or recipe page, what you would repeat, and one next variation."
+      ],
+      "minutes": 25,
+      "layout": "Recipe or ingredient sketch; observations in the margin; variations and actual costs below.",
+      "sources": [
+        "culinary",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "culinary_08",
+      "domain": "culinary",
+      "title": "A leftovers remix",
+      "family": "Recipes & budgets",
+      "paperTag": "COO/REC",
+      "question": "What did I make, what remained, and what should I investigate before reusing it?",
+      "steps": [
+        "Pick one dish, ingredient or real kitchen experience.",
+        "Note the setup, ingredients, changes and observations separately from explanations to research.",
+        "Record the source or recipe page, what you would repeat, and one next variation."
+      ],
+      "minutes": 25,
+      "layout": "Recipe or ingredient sketch; observations in the margin; variations and actual costs below.",
+      "sources": [
+        "culinary",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "homesteading"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "ai_01",
+      "domain": "ai",
+      "title": "Foundations",
+      "family": "Foundations",
+      "paperTag": "AI/FND",
+      "question": "What is AI, and how would I distinguish it from ordinary automation?",
+      "steps": [
+        "Choose one question or use case rather than a whole chapter.",
+        "Collect a source pointer; for product claims record the tool, version, date and relevant account context.",
+        "Sketch a model, compare an example, or run a documented prompt trial. Keep outputs distinct from your evaluation."
+      ],
+      "minutes": 10,
+      "layout": "Optional prompt lab: goal → prompt → one changed variable → output → your evaluation → next inquiry.",
+      "sources": [
+        "ai_framework",
+        "ai",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "philosopher"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "ai_02",
+      "domain": "ai",
+      "title": "History",
+      "family": "History",
+      "paperTag": "AI/HIS",
+      "question": "Which milestone would I like to understand in its historical context?",
+      "steps": [
+        "Choose one question or use case rather than a whole chapter.",
+        "Collect a source pointer; for product claims record the tool, version, date and relevant account context.",
+        "Sketch a model, compare an example, or run a documented prompt trial. Keep outputs distinct from your evaluation."
+      ],
+      "minutes": 25,
+      "layout": "Optional prompt lab: goal → prompt → one changed variable → output → your evaluation → next inquiry.",
+      "sources": [
+        "ai_framework",
+        "ai",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "philosopher"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "ai_03",
+      "domain": "ai",
+      "title": "Technical anatomy",
+      "family": "Technical anatomy",
+      "paperTag": "AI/ARC",
+      "question": "How could I draw an input-to-output system map without hiding the parts I do not understand?",
+      "steps": [
+        "Choose one question or use case rather than a whole chapter.",
+        "Collect a source pointer; for product claims record the tool, version, date and relevant account context.",
+        "Sketch a model, compare an example, or run a documented prompt trial. Keep outputs distinct from your evaluation."
+      ],
+      "minutes": 25,
+      "layout": "Optional prompt lab: goal → prompt → one changed variable → output → your evaluation → next inquiry.",
+      "sources": [
+        "ai_framework",
+        "ai",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "philosopher"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "ai_04",
+      "domain": "ai",
+      "title": "Learning & training",
+      "family": "Learning & training",
+      "paperTag": "AI/TRN",
+      "question": "How would I distinguish training, fine-tuning and inference?",
+      "steps": [
+        "Choose one question or use case rather than a whole chapter.",
+        "Collect a source pointer; for product claims record the tool, version, date and relevant account context.",
+        "Sketch a model, compare an example, or run a documented prompt trial. Keep outputs distinct from your evaluation."
+      ],
+      "minutes": 25,
+      "layout": "Optional prompt lab: goal → prompt → one changed variable → output → your evaluation → next inquiry.",
+      "sources": [
+        "ai_framework",
+        "ai",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "philosopher"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "ai_05",
+      "domain": "ai",
+      "title": "Reasoning & behavior",
+      "family": "Reasoning & behavior",
+      "paperTag": "AI/COG",
+      "question": "Which observed behavior am I describing, and which explanation is still an interpretation?",
+      "steps": [
+        "Choose one question or use case rather than a whole chapter.",
+        "Collect a source pointer; for product claims record the tool, version, date and relevant account context.",
+        "Sketch a model, compare an example, or run a documented prompt trial. Keep outputs distinct from your evaluation."
+      ],
+      "minutes": 25,
+      "layout": "Optional prompt lab: goal → prompt → one changed variable → output → your evaluation → next inquiry.",
+      "sources": [
+        "ai_framework",
+        "ai",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "philosopher"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "ai_06",
+      "domain": "ai",
+      "title": "Promptcraft",
+      "family": "Promptcraft",
+      "paperTag": "AI/PRM",
+      "question": "What happens if I change one prompt variable while keeping the task stable?",
+      "steps": [
+        "Choose one question or use case rather than a whole chapter.",
+        "Collect a source pointer; for product claims record the tool, version, date and relevant account context.",
+        "Sketch a model, compare an example, or run a documented prompt trial. Keep outputs distinct from your evaluation."
+      ],
+      "minutes": 25,
+      "layout": "Optional prompt lab: goal → prompt → one changed variable → output → your evaluation → next inquiry.",
+      "sources": [
+        "ai_framework",
+        "ai",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "philosopher"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "ai_07",
+      "domain": "ai",
+      "title": "Memory & personalization",
+      "family": "Memory & personalization",
+      "paperTag": "AI/MEM",
+      "question": "Which information is in this conversation, stored elsewhere, or used by a retrieval tool?",
+      "steps": [
+        "Choose one question or use case rather than a whole chapter.",
+        "Collect a source pointer; for product claims record the tool, version, date and relevant account context.",
+        "Sketch a model, compare an example, or run a documented prompt trial. Keep outputs distinct from your evaluation."
+      ],
+      "minutes": 10,
+      "layout": "Optional prompt lab: goal → prompt → one changed variable → output → your evaluation → next inquiry.",
+      "sources": [
+        "ai_framework",
+        "ai",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "philosopher"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "ai_08",
+      "domain": "ai",
+      "title": "Data & privacy",
+      "family": "Data & privacy",
+      "paperTag": "AI/DAT",
+      "question": "Where can information flow in one specific application and account configuration?",
+      "steps": [
+        "Choose one question or use case rather than a whole chapter.",
+        "Collect a source pointer; for product claims record the tool, version, date and relevant account context.",
+        "Sketch a model, compare an example, or run a documented prompt trial. Keep outputs distinct from your evaluation."
+      ],
+      "minutes": 25,
+      "layout": "Optional prompt lab: goal → prompt → one changed variable → output → your evaluation → next inquiry.",
+      "sources": [
+        "ai_framework",
+        "ai",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "philosopher"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "ai_09",
+      "domain": "ai",
+      "title": "Tools & workflows",
+      "family": "Tools & workflows",
+      "paperTag": "AI/TOO",
+      "question": "Where does a workflow need a human decision or an independently checked result?",
+      "steps": [
+        "Choose one question or use case rather than a whole chapter.",
+        "Collect a source pointer; for product claims record the tool, version, date and relevant account context.",
+        "Sketch a model, compare an example, or run a documented prompt trial. Keep outputs distinct from your evaluation."
+      ],
+      "minutes": 25,
+      "layout": "Optional prompt lab: goal → prompt → one changed variable → output → your evaluation → next inquiry.",
+      "sources": [
+        "ai_framework",
+        "ai",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "philosopher"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "ai_10",
+      "domain": "ai",
+      "title": "Personal applications",
+      "family": "Personal applications",
+      "paperTag": "AI/LIF",
+      "question": "Which real task would make a useful personal case study?",
+      "steps": [
+        "Choose one question or use case rather than a whole chapter.",
+        "Collect a source pointer; for product claims record the tool, version, date and relevant account context.",
+        "Sketch a model, compare an example, or run a documented prompt trial. Keep outputs distinct from your evaluation."
+      ],
+      "minutes": 25,
+      "layout": "Optional prompt lab: goal → prompt → one changed variable → output → your evaluation → next inquiry.",
+      "sources": [
+        "ai_framework",
+        "ai",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "philosopher"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "ai_11",
+      "domain": "ai",
+      "title": "Business & Willow",
+      "family": "Business & Willow",
+      "paperTag": "AI/BIZ",
+      "question": "What did an AI-assisted process change, and what outcome did I actually measure?",
+      "steps": [
+        "Choose one question or use case rather than a whole chapter.",
+        "Collect a source pointer; for product claims record the tool, version, date and relevant account context.",
+        "Sketch a model, compare an example, or run a documented prompt trial. Keep outputs distinct from your evaluation."
+      ],
+      "minutes": 25,
+      "layout": "Optional prompt lab: goal → prompt → one changed variable → output → your evaluation → next inquiry.",
+      "sources": [
+        "ai_framework",
+        "ai",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "philosopher"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "ai_12",
+      "domain": "ai",
+      "title": "Creativity",
+      "family": "Creativity",
+      "paperTag": "AI/ART",
+      "question": "Which choices were mine, which came from the tool, and how did the work evolve?",
+      "steps": [
+        "Choose one question or use case rather than a whole chapter.",
+        "Collect a source pointer; for product claims record the tool, version, date and relevant account context.",
+        "Sketch a model, compare an example, or run a documented prompt trial. Keep outputs distinct from your evaluation."
+      ],
+      "minutes": 25,
+      "layout": "Optional prompt lab: goal → prompt → one changed variable → output → your evaluation → next inquiry.",
+      "sources": [
+        "ai_framework",
+        "ai",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "philosopher"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "ai_13",
+      "domain": "ai",
+      "title": "Safety & ethics",
+      "family": "Safety & ethics",
+      "paperTag": "AI/ETH",
+      "question": "Which failure or ethical question deserves a concrete example and a counterargument?",
+      "steps": [
+        "Choose one question or use case rather than a whole chapter.",
+        "Collect a source pointer; for product claims record the tool, version, date and relevant account context.",
+        "Sketch a model, compare an example, or run a documented prompt trial. Keep outputs distinct from your evaluation."
+      ],
+      "minutes": 25,
+      "layout": "Optional prompt lab: goal → prompt → one changed variable → output → your evaluation → next inquiry.",
+      "sources": [
+        "ai_framework",
+        "ai",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "philosopher"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "ai_14",
+      "domain": "ai",
+      "title": "Society & economics",
+      "family": "Society & economics",
+      "paperTag": "AI/SOC",
+      "question": "Which claim about AI and society needs evidence before I adopt it?",
+      "steps": [
+        "Choose one question or use case rather than a whole chapter.",
+        "Collect a source pointer; for product claims record the tool, version, date and relevant account context.",
+        "Sketch a model, compare an example, or run a documented prompt trial. Keep outputs distinct from your evaluation."
+      ],
+      "minutes": 25,
+      "layout": "Optional prompt lab: goal → prompt → one changed variable → output → your evaluation → next inquiry.",
+      "sources": [
+        "ai_framework",
+        "ai",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "philosopher"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "ai_15",
+      "domain": "ai",
+      "title": "Future & philosophy",
+      "family": "Future & philosophy",
+      "paperTag": "AI/FUT",
+      "question": "Which parts are known, uncertain, hypothesized or speculative?",
+      "steps": [
+        "Choose one question or use case rather than a whole chapter.",
+        "Collect a source pointer; for product claims record the tool, version, date and relevant account context.",
+        "Sketch a model, compare an example, or run a documented prompt trial. Keep outputs distinct from your evaluation."
+      ],
+      "minutes": 25,
+      "layout": "Optional prompt lab: goal → prompt → one changed variable → output → your evaluation → next inquiry.",
+      "sources": [
+        "ai_framework",
+        "ai",
+        "universal"
+      ],
+      "connections": [
+        "science",
+        "philosopher"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "philosopher_01",
+      "domain": "philosopher",
+      "title": "Regional overview",
+      "family": "Thinkers, places & arguments",
+      "paperTag": "PHI/REG",
+      "question": "What setting and questions should frame this region before I study individual thinkers?",
+      "steps": [
+        "Name the thinker, region, era or question you are exploring.",
+        "Use a primary passage or a clearly attributed secondary explanation; distinguish quotation from paraphrase.",
+        "Draw a thought tree with influence, disagreement and your own analogy labeled separately."
+      ],
+      "minutes": 25,
+      "layout": "Context strip; core question; argument or influence tree; sourced quote space; reflection margin.",
+      "sources": [
+        "philosopher",
+        "universal"
+      ],
+      "connections": [
+        "ai",
+        "personal"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "philosopher_02",
+      "domain": "philosopher",
+      "title": "Thinker biography",
+      "family": "Thinkers, places & arguments",
+      "paperTag": "PHI/BIO",
+      "question": "How did this thinker’s setting shape the questions they pursued?",
+      "steps": [
+        "Name the thinker, region, era or question you are exploring.",
+        "Use a primary passage or a clearly attributed secondary explanation; distinguish quotation from paraphrase.",
+        "Draw a thought tree with influence, disagreement and your own analogy labeled separately."
+      ],
+      "minutes": 25,
+      "layout": "Context strip; core question; argument or influence tree; sourced quote space; reflection margin.",
+      "sources": [
+        "philosopher",
+        "universal"
+      ],
+      "connections": [
+        "ai",
+        "personal"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "philosopher_03",
+      "domain": "philosopher",
+      "title": "A principle and its branches",
+      "family": "Thinkers, places & arguments",
+      "paperTag": "PHI/TREE",
+      "question": "Which later questions, interpretations or disagreements branch from this principle?",
+      "steps": [
+        "Name the thinker, region, era or question you are exploring.",
+        "Use a primary passage or a clearly attributed secondary explanation; distinguish quotation from paraphrase.",
+        "Draw a thought tree with influence, disagreement and your own analogy labeled separately."
+      ],
+      "minutes": 25,
+      "layout": "Context strip; core question; argument or influence tree; sourced quote space; reflection margin.",
+      "sources": [
+        "philosopher",
+        "universal"
+      ],
+      "connections": [
+        "ai",
+        "personal"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "philosopher_04",
+      "domain": "philosopher",
+      "title": "Argument and objection",
+      "family": "Thinkers, places & arguments",
+      "paperTag": "PHI/LOG",
+      "question": "What is the strongest form of the argument and its strongest objection?",
+      "steps": [
+        "Name the thinker, region, era or question you are exploring.",
+        "Use a primary passage or a clearly attributed secondary explanation; distinguish quotation from paraphrase.",
+        "Draw a thought tree with influence, disagreement and your own analogy labeled separately."
+      ],
+      "minutes": 25,
+      "layout": "Context strip; core question; argument or influence tree; sourced quote space; reflection margin.",
+      "sources": [
+        "philosopher",
+        "universal"
+      ],
+      "connections": [
+        "ai",
+        "personal"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "philosopher_05",
+      "domain": "philosopher",
+      "title": "Two traditions in conversation",
+      "family": "Thinkers, places & arguments",
+      "paperTag": "PHI/CMP",
+      "question": "Where do two traditions ask similar questions, and where would comparison flatten important differences?",
+      "steps": [
+        "Name the thinker, region, era or question you are exploring.",
+        "Use a primary passage or a clearly attributed secondary explanation; distinguish quotation from paraphrase.",
+        "Draw a thought tree with influence, disagreement and your own analogy labeled separately."
+      ],
+      "minutes": 25,
+      "layout": "Context strip; core question; argument or influence tree; sourced quote space; reflection margin.",
+      "sources": [
+        "philosopher",
+        "universal"
+      ],
+      "connections": [
+        "ai",
+        "personal"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "philosopher_06",
+      "domain": "philosopher",
+      "title": "Corporate philosophy",
+      "family": "Thinkers, places & arguments",
+      "paperTag": "PHI/COR",
+      "question": "Which stated principle guides a real organizational decision, and what tensions does it expose?",
+      "steps": [
+        "Name the thinker, region, era or question you are exploring.",
+        "Use a primary passage or a clearly attributed secondary explanation; distinguish quotation from paraphrase.",
+        "Draw a thought tree with influence, disagreement and your own analogy labeled separately."
+      ],
+      "minutes": 25,
+      "layout": "Context strip; core question; argument or influence tree; sourced quote space; reflection margin.",
+      "sources": [
+        "philosopher",
+        "universal"
+      ],
+      "connections": [
+        "ai",
+        "personal"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "philosopher_07",
+      "domain": "philosopher",
+      "title": "A sourced quotation page",
+      "family": "Thinkers, places & arguments",
+      "paperTag": "PHI/QUO",
+      "question": "Can I trace the exact words to a work, translation and passage?",
+      "steps": [
+        "Name the thinker, region, era or question you are exploring.",
+        "Use a primary passage or a clearly attributed secondary explanation; distinguish quotation from paraphrase.",
+        "Draw a thought tree with influence, disagreement and your own analogy labeled separately."
+      ],
+      "minutes": 10,
+      "layout": "Context strip; core question; argument or influence tree; sourced quote space; reflection margin.",
+      "sources": [
+        "philosopher",
+        "universal"
+      ],
+      "connections": [
+        "ai",
+        "personal"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "philosopher_08",
+      "domain": "philosopher",
+      "title": "Daoist principles: an inquiry",
+      "family": "Thinkers, places & arguments",
+      "paperTag": "PHI/DAO",
+      "question": "Which principle would I like to trace through primary text, interpretation and personal reflection?",
+      "steps": [
+        "Name the thinker, region, era or question you are exploring.",
+        "Use a primary passage or a clearly attributed secondary explanation; distinguish quotation from paraphrase.",
+        "Draw a thought tree with influence, disagreement and your own analogy labeled separately."
+      ],
+      "minutes": 25,
+      "layout": "Context strip; core question; argument or influence tree; sourced quote space; reflection margin.",
+      "sources": [
+        "philosopher",
+        "universal"
+      ],
+      "connections": [
+        "ai",
+        "personal"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "homesteading_01",
+      "domain": "homesteading",
+      "title": "The Hearthstead vision",
+      "family": "Luminous Hearthstead",
+      "paperTag": "HOM",
+      "question": "Which parts of the five-family vision matter most, and which assumptions need investigation?",
+      "steps": [
+        "Start with the stated vision or a specific observed need.",
+        "Draw relationships and list unknowns, sources and decisions separately.",
+        "Choose one research question or observation to bring back to the book."
+      ],
+      "minutes": 10,
+      "layout": "Site or system sketch, practical questions, source pointers and dated observations.",
+      "sources": [
+        "homesteading",
+        "universal"
+      ],
+      "connections": [
+        "culinary",
+        "home_diy"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "homesteading_02",
+      "domain": "homesteading",
+      "title": "Land and site questions",
+      "family": "Luminous Hearthstead",
+      "paperTag": "HOM/BLD",
+      "question": "What would I need to establish about a possible site before planning its systems?",
+      "steps": [
+        "Start with the stated vision or a specific observed need.",
+        "Draw relationships and list unknowns, sources and decisions separately.",
+        "Choose one research question or observation to bring back to the book."
+      ],
+      "minutes": 25,
+      "layout": "Site or system sketch, practical questions, source pointers and dated observations.",
+      "sources": [
+        "homesteading",
+        "universal"
+      ],
+      "connections": [
+        "culinary",
+        "home_diy"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "homesteading_03",
+      "domain": "homesteading",
+      "title": "Construction learning map",
+      "family": "Luminous Hearthstead",
+      "paperTag": "BLD",
+      "question": "Which building system do I want to understand before attempting a project?",
+      "steps": [
+        "Start with the stated vision or a specific observed need.",
+        "Draw relationships and list unknowns, sources and decisions separately.",
+        "Choose one research question or observation to bring back to the book."
+      ],
+      "minutes": 25,
+      "layout": "Site or system sketch, practical questions, source pointers and dated observations.",
+      "sources": [
+        "homesteading",
+        "universal"
+      ],
+      "connections": [
+        "culinary",
+        "home_diy"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "homesteading_04",
+      "domain": "homesteading",
+      "title": "Gardens, cranberries and groves",
+      "family": "Luminous Hearthstead",
+      "paperTag": "AGR",
+      "question": "Which growing questions need site-specific sources and seasonal observations?",
+      "steps": [
+        "Start with the stated vision or a specific observed need.",
+        "Draw relationships and list unknowns, sources and decisions separately.",
+        "Choose one research question or observation to bring back to the book."
+      ],
+      "minutes": 25,
+      "layout": "Site or system sketch, practical questions, source pointers and dated observations.",
+      "sources": [
+        "homesteading",
+        "universal"
+      ],
+      "connections": [
+        "culinary",
+        "home_diy"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "homesteading_05",
+      "domain": "homesteading",
+      "title": "Horses and livestock",
+      "family": "Luminous Hearthstead",
+      "paperTag": "LIV",
+      "question": "Which care, land and resource questions should guide later research?",
+      "steps": [
+        "Start with the stated vision or a specific observed need.",
+        "Draw relationships and list unknowns, sources and decisions separately.",
+        "Choose one research question or observation to bring back to the book."
+      ],
+      "minutes": 25,
+      "layout": "Site or system sketch, practical questions, source pointers and dated observations.",
+      "sources": [
+        "homesteading",
+        "universal"
+      ],
+      "connections": [
+        "culinary",
+        "home_diy"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "homesteading_06",
+      "domain": "homesteading",
+      "title": "Power and water systems",
+      "family": "Luminous Hearthstead",
+      "paperTag": "ENR/WAT",
+      "question": "What inputs, outputs, constraints and professional questions belong on a system sketch?",
+      "steps": [
+        "Start with the stated vision or a specific observed need.",
+        "Draw relationships and list unknowns, sources and decisions separately.",
+        "Choose one research question or observation to bring back to the book."
+      ],
+      "minutes": 25,
+      "layout": "Site or system sketch, practical questions, source pointers and dated observations.",
+      "sources": [
+        "homesteading",
+        "universal"
+      ],
+      "connections": [
+        "culinary",
+        "home_diy"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "homesteading_07",
+      "domain": "homesteading",
+      "title": "The creators’ workshop",
+      "family": "Luminous Hearthstead",
+      "paperTag": "HOM/BLD",
+      "question": "How might the workshop support the shared vision, and what requirements are still assumptions?",
+      "steps": [
+        "Start with the stated vision or a specific observed need.",
+        "Draw relationships and list unknowns, sources and decisions separately.",
+        "Choose one research question or observation to bring back to the book."
+      ],
+      "minutes": 25,
+      "layout": "Site or system sketch, practical questions, source pointers and dated observations.",
+      "sources": [
+        "homesteading",
+        "universal"
+      ],
+      "connections": [
+        "culinary",
+        "home_diy"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "homesteading_08",
+      "domain": "homesteading",
+      "title": "Five-family agreements",
+      "family": "Luminous Hearthstead",
+      "paperTag": "HOM/GOV",
+      "question": "How would responsibilities, shared output and decision-making be described clearly?",
+      "steps": [
+        "Start with the stated vision or a specific observed need.",
+        "Draw relationships and list unknowns, sources and decisions separately.",
+        "Choose one research question or observation to bring back to the book."
+      ],
+      "minutes": 25,
+      "layout": "Site or system sketch, practical questions, source pointers and dated observations.",
+      "sources": [
+        "homesteading",
+        "universal"
+      ],
+      "connections": [
+        "culinary",
+        "home_diy"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "homesteading_09",
+      "domain": "homesteading",
+      "title": "Homeschool and skillshare",
+      "family": "Luminous Hearthstead",
+      "paperTag": "EDU",
+      "question": "Which learning experience could connect family life with practical skills?",
+      "steps": [
+        "Start with the stated vision or a specific observed need.",
+        "Draw relationships and list unknowns, sources and decisions separately.",
+        "Choose one research question or observation to bring back to the book."
+      ],
+      "minutes": 25,
+      "layout": "Site or system sketch, practical questions, source pointers and dated observations.",
+      "sources": [
+        "homesteading",
+        "universal"
+      ],
+      "connections": [
+        "culinary",
+        "home_diy"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "homesteading_10",
+      "domain": "homesteading",
+      "title": "Seasonal reflection",
+      "family": "Luminous Hearthstead",
+      "paperTag": "HOM/AGR",
+      "question": "What did we observe this season, and what should change next time?",
+      "steps": [
+        "Start with the stated vision or a specific observed need.",
+        "Draw relationships and list unknowns, sources and decisions separately.",
+        "Choose one research question or observation to bring back to the book."
+      ],
+      "minutes": 25,
+      "layout": "Site or system sketch, practical questions, source pointers and dated observations.",
+      "sources": [
+        "homesteading",
+        "universal"
+      ],
+      "connections": [
+        "culinary",
+        "home_diy"
+      ],
+      "origin": "source_adapted"
+    },
+    {
+      "id": "home_diy_01",
+      "domain": "home_diy",
+      "title": "Understand one home system",
+      "family": "Your own starting point",
+      "paperTag": "REF",
+      "question": "How does this system work, what can I describe, and what needs a qualified source?",
+      "steps": [
+        "Capture your original account.",
+        "Add a paper or digital reference and a sketch if useful.",
+        "Choose a next question and cross-link a related book."
+      ],
+      "minutes": 10,
+      "layout": "Question, central sketch, notes around it, and a small space for the next question.",
+      "sources": [
+        "universal"
+      ],
+      "connections": [],
+      "origin": "editorial_suggestion"
+    },
+    {
+      "id": "garage_01",
+      "domain": "garage",
+      "title": "A diagnostic trail",
+      "family": "Your own starting point",
+      "paperTag": "REF",
+      "question": "What was the symptom, what did I check, and what evidence changed my next step?",
+      "steps": [
+        "Capture your original account.",
+        "Add a paper or digital reference and a sketch if useful.",
+        "Choose a next question and cross-link a related book."
+      ],
+      "minutes": 10,
+      "layout": "Question, central sketch, notes around it, and a small space for the next question.",
+      "sources": [
+        "universal"
+      ],
+      "connections": [],
+      "origin": "editorial_suggestion"
+    },
+    {
+      "id": "personal_01",
+      "domain": "personal",
+      "title": "A thread worth keeping",
+      "family": "Your own starting point",
+      "paperTag": "REF",
+      "question": "Which idea or experience would I like to revisit, and what would help me find it?",
+      "steps": [
+        "Capture your original account.",
+        "Add a paper or digital reference and a sketch if useful.",
+        "Choose a next question and cross-link a related book."
+      ],
+      "minutes": 10,
+      "layout": "Question, central sketch, notes around it, and a small space for the next question.",
+      "sources": [
+        "universal"
+      ],
+      "connections": [],
+      "origin": "editorial_suggestion"
+    }
+  ],
+  "principles": [
+    "Choose a question, not an entire book.",
+    "Use the page shape that suits the idea.",
+    "Add page numbers after handwriting, not before.",
+    "Keep a source pointer and a way back.",
+    "Let corrections show how understanding changed."
+  ],
+  "resources": {
+    "science": [
+      {
+        "title": "DK Ultimate Visual Dictionary of Science",
+        "note": "Mentioned in the Sciences chat. Check your exact edition and actual page; no pagination has been inferred."
+      }
+    ],
+    "culinary": [
+      {
+        "title": "Salt, Fat, Acid, Heat — Samin Nosrat",
+        "note": "Reference named by the prior assistant; locate the edition and passage yourself."
+      },
+      {
+        "title": "On Food and Cooking — Harold McGee",
+        "note": "Reference named by the prior assistant; this guide has not checked a particular edition or page."
+      }
+    ],
+    "homesteading": [
+      {
+        "title": "Dick and James Strawbridge book",
+        "note": "Named by you, with the title uncertain in the source chat. Confirm the exact title and edition before citing it."
+      }
+    ],
+    "ai": [
+      {
+        "title": "Official technical documentation and research papers",
+        "note": "Use a dated source for the particular product or concept you choose to investigate."
+      }
+    ],
+    "philosopher": [
+      {
+        "title": "Primary works, translations and historical context",
+        "note": "Record work, translator or edition, and exact passage. The earlier mock-layout PDF has not been recovered by this update."
+      }
+    ]
+  }
+}

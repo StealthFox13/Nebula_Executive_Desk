@@ -1,0 +1,220 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "app.py",
+      "bytes": 22721,
+      "sha256": "2a71154264cecf8927dfc8e72a1e24ef352c4cff19faf18f0abc8c7281a046b2"
+    },
+    {
+      "path": "ATTRIBUTION.md",
+      "bytes": 690,
+      "sha256": "a32b518d3426b9d5b61489de17d1e9b13e805c87b6a134a14975b5baafb794b9"
+    },
+    {
+      "path": "backup-nebula.cmd",
+      "bytes": 182,
+      "sha256": "f980f18c41f5bc2cdb4b0098a8f5bf322aca4db45a5f5b1b488bf0cd2cd56ff6"
+    },
+    {
+      "path": "clock.py",
+      "bytes": 4315,
+      "sha256": "abe6525ab77967f4e1fe009d1d0aa149a46a4497bd29a07f1622afef3fcc70ff"
+    },
+    {
+      "path": "config.example.json",
+      "bytes": 271,
+      "sha256": "735ee5e16901fa6e98a4d7dd03f4948a61b14ddfbd6e8e50818ec771f9a980e0"
+    },
+    {
+      "path": "DATA_MIGRATION_AND_RECOVERY.md",
+      "bytes": 4987,
+      "sha256": "31e0c541aa295439d5f435e861cd924e215714f6911e47c26f95f7653ad50612"
+    },
+    {
+      "path": "diagnose-nebula.cmd",
+      "bytes": 184,
+      "sha256": "bc372aacddb9b3fb5ec8248355f21960a55bc4d8fadd1b3a5ebf5d4c9eb7b929"
+    },
+    {
+      "path": "donor/dream.py",
+      "bytes": 10114,
+      "sha256": "78bc13ed2446d06cd38a01c1cc019d71173ae6d27c576ae3a1cd33c0996e4795"
+    },
+    {
+      "path": "donor/fractal.py",
+      "bytes": 8740,
+      "sha256": "e9d0610f14e84f8f9bcc2a8d064caa2ed68d6b40093e30eb9dd6db8e20215bfc"
+    },
+    {
+      "path": "donor/librarian.py",
+      "bytes": 12040,
+      "sha256": "30dfa16caf3e250929c21ae3998f97a1cc423fdc7eb6a1438a3b1de5b44b6e52"
+    },
+    {
+      "path": "donor/owner_identity.py",
+      "bytes": 3891,
+      "sha256": "ea36cb97550e56fca559c99bdc1f3dc80866be23ca301b447e78d4c343c60169"
+    },
+    {
+      "path": "donor/storyship.py",
+      "bytes": 9401,
+      "sha256": "2c6ab03b3b8c20c332d31cf9c0225f45b104f8c722084f1ed4ff9f7d338d4cce"
+    },
+    {
+      "path": "donor/studio.py",
+      "bytes": 10058,
+      "sha256": "efda9c5db04343d03fc211040e250a2cca8589534304353e35bb75ffc5c85213"
+    },
+    {
+      "path": "donor_unit.py",
+      "bytes": 1202,
+      "sha256": "89bb66efdcab79cc204c0c795a7484342965dcad19bc10350c4f0f5914df3b30"
+    },
+    {
+      "path": "drive.py",
+      "bytes": 13419,
+      "sha256": "2a97f189a104fbb60349a3ef790ff87e612d38ef3099f534c56ffa2ed063fc08"
+    },
+    {
+      "path": "DRIVE_SETUP.md",
+      "bytes": 4305,
+      "sha256": "66a0d2366ef6d7541a3288e4003b4148cf50eb316f13ec93d31b05eba77bb3a7"
+    },
+    {
+      "path": "drive_worker.py",
+      "bytes": 10603,
+      "sha256": "59e787c21ca25dc683e397d9933ace90243ec23472c01adefd3c7fb5bc5f285d"
+    },
+    {
+      "path": "migration.py",
+      "bytes": 12556,
+      "sha256": "b53934d8676de1b9b0a67d8e144750a23e40270e91fb021adb1720b91cf418be"
+    },
+    {
+      "path": "migrations/001.sql",
+      "bytes": 1640,
+      "sha256": "57ef197da7e9c310ba934efd3147e00a626961b1315f759e4d38dbab9509d164"
+    },
+    {
+      "path": "migrations/002.sql",
+      "bytes": 71,
+      "sha256": "4ee04311ede594f6bf8055688c51a5171dfbdb47a018427415faba05c236b6ef"
+    },
+    {
+      "path": "model.py",
+      "bytes": 11550,
+      "sha256": "82701e04fba76671622cc9a61491bdb7b6db8d14e45fd52078eecf59d9ea297b"
+    },
+    {
+      "path": "nebula-python.cmd",
+      "bytes": 738,
+      "sha256": "90e03b00a1413a63ed6a0acc590d5ae262fb6bfbb3192751cbe028d5dbb69436"
+    },
+    {
+      "path": "README_START_HERE.md",
+      "bytes": 5084,
+      "sha256": "e4c1be23858643ea7639b2bf726836dcf03cfd07cf945d324e6f9019e1f803c9"
+    },
+    {
+      "path": "recovery.py",
+      "bytes": 10672,
+      "sha256": "6c8c7476d284b299b6f089577b614a326a31c079559651a595489a2eae01d27d"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "bytes": 1423,
+      "sha256": "faf1e8b7d5a0ccfc730b2750c977da374d96e76e87c8486b23056d60a2783494"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 95,
+      "sha256": "cd7a19c74c39cd90ca5dcfced289140f79bba32695b62d1ba280fc6e1c7289b8"
+    },
+    {
+      "path": "scratch.py",
+      "bytes": 503,
+      "sha256": "470609046ebe8a3a23dd44d874a7a60179f22b4dd7b717b0042911fcc2a2ceac"
+    },
+    {
+      "path": "start-nebula.cmd",
+      "bytes": 181,
+      "sha256": "655ef94ae0329d63667fc131181dade4eb96df943c1247a50320d240083cabc2"
+    },
+    {
+      "path": "static/chat.js",
+      "bytes": 6543,
+      "sha256": "f88a05d58ca6d1f9bef4bd1cf8959038c12acf420041428137949e426b8233f6"
+    },
+    {
+      "path": "static/desk.css",
+      "bytes": 7288,
+      "sha256": "49ba22f03f0dfbbe3bd0f32000e2a54672c3ed64c80c292ec01a42beb386036e"
+    },
+    {
+      "path": "static/desk.js",
+      "bytes": 23403,
+      "sha256": "8afe9cdb40bb8e65ec01e87f1007303723d861f48fe91ad2acb666acd0ada530"
+    },
+    {
+      "path": "static/guides.json",
+      "bytes": 79653,
+      "sha256": "ce24b50ece2ddea89991a7e2e3598771bf275a76d017dae4217bbcb66852664e"
+    },
+    {
+      "path": "static/index.html",
+      "bytes": 3341,
+      "sha256": "6b7e2b5dc8c55d3b62fdb4fe63453726bf6a1e24e29541cff87f9d01c6beac36"
+    },
+    {
+      "path": "static/pages.js",
+      "bytes": 15176,
+      "sha256": "2ad9b2cfce60116d164bd975d4169198fa29cefbd6f2ea9d6e58dc33a58f94ae"
+    },
+    {
+      "path": "static/priority.mjs",
+      "bytes": 2236,
+      "sha256": "182f574bcc3d0b477b85069bee7bcdf8df4c5f3b4d9d84dafd2014f87c2fa809"
+    },
+    {
+      "path": "static/ui.js",
+      "bytes": 3497,
+      "sha256": "9e320cb637bbaa34224b57a8c4c970c7039f1356a49826060faeefff4d9fbbb0"
+    },
+    {
+      "path": "store.py",
+      "bytes": 9504,
+      "sha256": "c0e07a9661ae9dc1fc514dc02a7f3d1cc0ada0bdfb63c9028b346d95d9f30eb4"
+    },
+    {
+      "path": "tasks.py",
+      "bytes": 7896,
+      "sha256": "9ca36c7bab52b6fb1c13dfc1e6bf102f33370bb53ac13e9cc328ec28b9464bfe"
+    },
+    {
+      "path": "tests/browser_smoke.cjs",
+      "bytes": 5800,
+      "sha256": "26530904c56f994c5e667e53dee6a8495003fec17c05c38f21cda08ebb1e785f"
+    },
+    {
+      "path": "tests/test_acceptance.py",
+      "bytes": 18570,
+      "sha256": "68ab3230fcb420328ff4693804a6583eb15c37be3ef332c51b8d5deb05e756ad"
+    },
+    {
+      "path": "tests/test_model.py",
+      "bytes": 4085,
+      "sha256": "474799de176690517283e399c22de8971cb012780c4fb668523d2ecfd9237bb5"
+    },
+    {
+      "path": "VERIFICATION_REPORT.md",
+      "bytes": 6709,
+      "sha256": "86ccb740b519cf2bfeaa9ba847f73093c3245ded28f9f349276cf688ea81221e"
+    },
+    {
+      "path": "verify_release.py",
+      "bytes": 916,
+      "sha256": "b0ecd62853b0e2d87c6e88f3737d47d547f446b772a0f490680ed00d2123327b"
+    }
+  ]
+}

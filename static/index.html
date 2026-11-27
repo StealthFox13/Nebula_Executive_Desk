@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="local-token" content="__LOCAL_TOKEN__"><title>Bladed Bolt Local</title><link rel="stylesheet" href="/desk.css">
+<script type="module" src="/desk.js"></script></head>
+<body>
+<a class="skip" href="#main">Skip to workspace</a>
+<header class="top">
+  <button id="nav-toggle" class="icon" aria-expanded="false" aria-controls="rail" aria-label="Navigation">☰</button>
+  <div class="brand"><span class="bolt" aria-hidden="true">ϟ</span><div><strong>Bladed Bolt</strong><small>NEBULA EXECUTIVE DESK</small></div></div>
+  <form id="search-form" class="top-search" role="search"><input id="global-search" type="search" placeholder="Search this context" aria-label="Search records"><button>Search</button></form>
+  <button id="vault" data-nav="vault">Context Vault</button>
+  <button id="open-chat" class="primary" aria-controls="chat" aria-expanded="false">Nebula Chat</button>
+</header>
+<div class="layout">
+  <nav id="rail" aria-label="Main navigation">
+    <div class="rail-section"><span>DESK</span>
+      <button data-nav="home">Command center</button><button data-nav="tasks">Tasks &amp; planning</button>
+      <button data-nav="docs">Documents &amp; notes</button><button data-nav="inbox">Inbox &amp; handoffs</button>
+      <button data-nav="receipts">Receipts</button><button data-nav="time">Time &amp; value</button>
+    </div>
+    <div class="rail-section"><span>CONTEXT</span>
+      <button data-nav="projects">Areas &amp; projects</button><button data-nav="world">Worlds</button>
+      <button data-nav="knowledge">Knowledge</button>
+    </div>
+    <div class="rail-section"><span>SYSTEM</span>
+      <button data-nav="protocol">Third Brain Protocol</button><button data-nav="systems">Static Collective Systems</button>
+      <button data-nav="connections">Connections &amp; settings</button>
+    </div>
+    <div class="rail-footer"><span class="lamp"></span> Local workspace</div>
+  </nav>
+  <main id="main" tabindex="-1">
+    <div class="crumb"><span id="location">DESK</span><label>Context <select id="scope"><option value="">Shared desk</option></select></label></div>
+    <div id="view"><h1>Opening workspace…</h1></div>
+  </main>
+</div>
+<aside id="chat" class="chat" hidden aria-label="Nebula Chat">
+  <header><div><h2>Nebula Chat</h2><p id="chat-scope"></p></div><button id="expand-chat" aria-pressed="false">Expand</button><button id="close-chat">Close</button></header>
+  <label>Local model <select id="chat-model"><option value="">Select model</option></select></label>
+  <button id="chat-model-refresh">Refresh models</button>
+  <details><summary>Context references</summary><div id="chat-sources"></div></details>
+  <div id="messages" role="log" aria-label="Conversation"></div>
+  <p id="chat-progress" role="status"></p>
+  <form id="chat-form"><label for="prompt">Message</label><textarea id="prompt" rows="3" maxlength="8000" required></textarea>
+    <div class="actions"><button class="primary">Send to Ollama</button><button type="button" id="cancel-chat" disabled>Cancel generation</button></div>
+  </form>
+</aside>
+<dialog id="editor" aria-labelledby="dialog-title"><div id="editor-content"></div></dialog>
+<output id="notice" hidden role="status"></output>
+</body></html>

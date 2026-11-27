@@ -1,0 +1,7 @@
+{
+  "data_root": "data",
+  "port": 7789,
+  "ollama": {"port": 11434, "profiles": {}},
+  "drive": {"enabled": false, "refresh_minutes": 15, "cache_cap_bytes": 5368709120, "accounts": []},
+  "navigator": {"allowed_root": "", "entry_file": "Noera Project Navigator.html"}
+}
